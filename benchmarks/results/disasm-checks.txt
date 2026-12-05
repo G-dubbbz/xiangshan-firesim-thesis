@@ -1,0 +1,29 @@
+EM1 mulw per loop: 1
+EM5 mulw per loop: 5
+DPcvt conversions/moves:
+      1 fcvt.d.s
+      1 fcvt.s.d
+      2 fmv.w.x
+DPT conversions/moves:
+      1 fcvt.d.s
+      1 fcvt.s.d
+      1 fcvt.w.d
+      5 fmv.d.x
+      2 fmv.s
+      2 fmv.w.x
+      3 fmv.x.d
+DPTd conversions/moves:
+      1 fcvt.w.d
+      2 fmv.d
+      7 fmv.d.x
+      3 fmv.x.d
+MC arrays:
+0000000080001008 B arr9
+0000000080009008 B arr8
+0000000080011008 B arr7
+0000000080019008 B arr6
+0000000080021008 B arr5
+0000000080029008 B arr4
+0000000080031008 B arr3
+0000000080039008 B arr2
+0000000080041008 B arr1

@@ -1,0 +1,30 @@
+bench,iterations,unit,instr_per_iter,medium_boom_cycles_per_iter,mega_boom_cycles_per_iter,xiangshan_cycles_per_iter
+CCh,131072,iteration (1 random branch),9.0,11.45,9.79,12.79
+CCe,8192,iteration,9.0,6.11,3.22,3.91
+EM1,4096,iteration (1 mulw),4.0,6.05,6.04,3.03
+EM5,4096,iteration (5 mulw),8.0,7.54,7.54,3.89
+ED1,4096,iteration (1 divw),3.0,7.04,7.04,8.04
+EF,4096,iteration (8 fmul.s),10.0,8.07,7.06,5.57
+EI,4096,iteration,9.0,5.10,3.05,3.05
+DP1f,16384,element,8.0,8.94,4.91,4.93
+DP1d,32384,element,8.0,8.55,4.55,6.02
+DPcvt,4096,element (2 conversions),7.0,4.90,2.36,4.67
+DPT,4096,element (1 sin call),28.0,17.50,10.43,20.54
+DPTd,2048,element (1 sin call),26.1,17.32,9.27,19.62
+MC,8192,iteration (9 loads),31.0,120.33,63.20,42.91
+MCS,8192,iteration (9 stores),23.0,381.21,77.49,52.80
+MD,8196,node,4.0,15.13,8.32,8.54
+MI,8192,iteration (8 loads),20.0,10.09,9.03,9.08
+MIM,2048,iteration (8 loads),18.2,167.40,76.15,170.65
+MIM2,2048,iteration (8 loads),18.2,129.08,61.00,131.43
+ML2,65535,iteration (1 dependent load),11.0,49.69,49.51,80.77
+ML2_st,65535,"iteration (1 dependent load, 1 store)",12.0,53.97,49.80,94.21
+ML2_BW_ld,32768,"iteration (3 loads, same element)",16.0,31.35,15.84,43.43
+ML2_BW_st,32768,iteration (1 store),11.0,36.17,19.93,37.96
+ML2_BW_ldst,32768,iteration,17.0,42.60,21.14,51.19
+MM,65538,node,4.0,64.58,67.24,115.03
+MM_st,65538,node,3.0,68.05,69.97,131.17
+M_Dyn,4096,"iteration (1 load, 1 store)",21.0,109.14,82.27,177.55
+STL2,4096,store,11.0,36.08,20.06,38.58
+STL2b,65536,store,4.0,29.78,23.14,26.38
+STc,16384,store,4.0,2.15,1.04,2.65
