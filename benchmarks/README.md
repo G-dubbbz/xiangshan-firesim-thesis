@@ -15,6 +15,8 @@ All 40 benchmarks of the suite are run.
 | `rt/plot_results.py` | Figures and `summary.txt` in `results/plots/`. |
 | `rt/common.h`, `rt/rt_*.c`, `rt/crt_xs.S`, `rt/link_xs.ld` | ROI measurement (`mcycle`/`minstret`, fenced) and the two runtimes. |
 | `rt/calib/` | Calibration of the ROI measurement. |
+| `rt/probe_mem_stats.py` | Memory-port statistics in the ROI from XiangShan's probe logs → `results/xs-memport.csv`. |
+| `rt/per_iteration.py` | Cycles per loop iteration from `comparison.csv` and the kernels' loop structure → `results/per-iteration.csv`. |
 
 All commands run **inside the container on an IDUN compute node** (see `docs/REPRODUCE.md`
 §2), except `git push`/`pull`, which run in the host shell. `$THESIS` is the repository
