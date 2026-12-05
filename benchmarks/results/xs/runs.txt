@@ -1,0 +1,63 @@
+done CCh  rc=127  0s  limit=8000000
+done CCh_st  rc=127  0s  limit=8000000
+done CCa  rc=127  0s  limit=8000000
+done CCm  rc=127  0s  limit=8000000
+done CCe  rc=127  0s  limit=8000000
+done CCl  rc=127  0s  limit=8000000
+done CRf  rc=127  0s  limit=8000000
+done CF1  rc=127  0s  limit=8000000
+done CS3  rc=127  0s  limit=8000000
+done CS1  rc=127  0s  limit=8000000
+done ED1  rc=127  0s  limit=8000000
+done EF  rc=127  0s  limit=8000000
+done EI  rc=127  0s  limit=8000000
+done DPcvt  rc=127  0s  limit=8000000
+done EM1  rc=127  0s  limit=8000000
+done EM5  rc=127  0s  limit=8000000
+done MC  rc=127  0s  limit=8000000
+done MI  rc=127  0s  limit=8000000
+done MIP  rc=127  0s  limit=8000000
+done DP1f  rc=127  0s  limit=8000000
+done ML2_BW_ldst  rc=127  0s  limit=8000000
+done STL2b  rc=127  0s  limit=8000000
+done MCS  rc=127  0s  limit=8000000
+done CCh_st  pass  rc=0  151s  limit=60000000
+done CCl  pass  rc=0  202s  limit=60000000
+done MI  pass  rc=0  275s  limit=60000000
+done DPT  pass  rc=0  310s  limit=60000000
+done CRf  pass  rc=0  314s  limit=60000000
+done CCe  pass  rc=0  127s  limit=60000000
+done DP1f  pass  rc=0  421s  limit=60000000
+done CCm  pass  rc=0  131s  limit=60000000
+done STc  pass  rc=0  187s  limit=60000000
+done DPTd  pass  rc=0  162s  limit=60000000
+done CRm  pass  rc=0  186s  limit=60000000
+done CS3  pass  rc=0  376s  limit=60000000
+done CCa  pass  rc=0  132s  limit=60000000
+done EF  pass  rc=0  95s  limit=60000000
+done EI  pass  rc=0  57s  limit=60000000
+done DPcvt  pass  rc=0  98s  limit=60000000
+done CF1  pass  rc=0  38s  limit=60000000
+done EM1  pass  rc=0  57s  limit=60000000
+done EM5  pass  rc=0  70s  limit=60000000
+done CS1  pass  rc=0  62s  limit=60000000
+done ED1  pass  rc=0  129s  limit=60000000
+done MIP  pass  rc=0  344s  limit=60000000
+done MD  pass  rc=0  764s  limit=60000000
+done MM_st  pass  rc=0  24474s  limit=60000000
+done CRd  pass  rc=0  93934s  limit=2000000000
+done STL2  pass  rc=0  2441s  limit=60000000
+done CCh  pass  rc=0  3500s  limit=60000000
+done ML2_BW_st  pass  rc=0  4690s  limit=60000000
+done MC  pass  rc=0  1256s  limit=60000000
+done ML2_BW_ld  pass  rc=0  5061s  limit=60000000
+done DP1d  pass  rc=0  573s  limit=60000000
+done ML2_BW_ldst  pass  rc=0  5591s  limit=60000000
+done MIM2  pass  rc=0  987s  limit=60000000
+done MCS  pass  rc=0  1439s  limit=60000000
+done MIM  pass  rc=0  1132s  limit=60000000
+done STL2b  pass  rc=0  4391s  limit=60000000
+done ML2  pass  rc=0  12125s  limit=60000000
+done ML2_st  pass  rc=0  19179s  limit=60000000
+done MM  pass  rc=0  27883s  limit=60000000
+done M_Dyn  pass  rc=0  31955s  limit=60000000
